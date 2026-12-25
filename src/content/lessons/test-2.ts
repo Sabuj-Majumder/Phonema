@@ -27,7 +27,7 @@ export const test2: Lesson = {
     'Write your answers as you listen. Check the word limit for each task.',
     'Your answers are saved as you go. You will see the correct answers after you submit.',
   ],
-  answerKeyStatus: 'provisional',
+  answerKeyStatus: 'official',
   activities: [
     {
       part: 1,

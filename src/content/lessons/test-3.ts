@@ -29,7 +29,7 @@ export const test3: Lesson = {
     'Write or choose your answers as you listen. Check the word limit for each task.',
     'Your answers are saved as you go. You will see the correct answers after you submit.',
   ],
-  answerKeyStatus: 'provisional',
+  answerKeyStatus: 'official',
   activities: [
     {
       part: 3,

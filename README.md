@@ -99,10 +99,10 @@ Tests sit next to the code they check (`*.test.ts`).
 
 - Recordings, questions and transcripts come from Cambridge IELTS 13 (Test 1), 14 (Test 2), 15 (Test 2) and
   18 (Test 2), via Engnovate. The project owner has confirmed permission to use them.
-- **The answer keys are provisional.** They were worked out from the transcripts. They were not copied from
-  the official Cambridge keys. See `source/answers/derived-answer-key.md` for the transcript evidence for every
-  answer. The results page tells learners this. After checking the keys against the official answers, set
-  `answerKeyStatus: 'official'` in each lesson file to remove that note.
+- The answer keys were worked out from the transcripts. On 25 December 2026 the project owner checked all of
+  them against the official Cambridge keys, and they all match. The transcript evidence for every answer is in
+  `source/answers/derived-answer-key.md`. For a new lesson whose answers have not been checked yet, set
+  `answerKeyStatus: 'provisional'`. The results page then shows learners a note saying so.
 - Three questions were rewritten for this website (Test 2 Q2 and Q6, Test 4 Q31). These are listed in the
   answer key file.
 - The vocabulary (meanings, examples, synonyms) was written for this website. Pronunciation uses the browser's
