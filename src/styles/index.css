@@ -1,0 +1,14 @@
+/*
+ * Phonema styles. Files are loaded in this order; later files build on earlier ones.
+ * Palette: #293681 (indigo), #4274D9 (blue), #95CCDD (sky), #D0E7E6 (mint).
+ */
+@import './base.css';
+@import './components.css';
+@import './layout.css';
+@import './home.css';
+@import './lesson.css';
+@import './questions.css';
+@import './vocabulary.css';
+@import './results.css';
+@import './summary.css';
+@import './guide.css';

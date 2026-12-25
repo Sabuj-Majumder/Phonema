@@ -1,0 +1,555 @@
+/* Home page: hero, features, test cards, Premium and teacher banner. */
+
+.hero {
+  border-bottom: 1px solid var(--border);
+  padding: 3rem 0 3.25rem;
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+  border: 0;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(149, 204, 221, 0.35), transparent 45%),
+    radial-gradient(circle at 10% 110%, rgba(208, 231, 230, 0.22), transparent 40%), var(--grad);
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding: 4.5rem 0 4.75rem;
+  }
+}
+
+.hero h1 {
+  max-width: 34rem;
+  font-size: clamp(2rem, 5.5vw, 3rem);
+  margin-bottom: 0.6rem;
+}
+
+.hero .lead {
+  color: var(--mint);
+  margin-bottom: 1.75rem;
+}
+
+.about p {
+  max-width: 38rem;
+}
+
+.test-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .test-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .test-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.test-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow);
+  padding: 0;
+  overflow: hidden;
+  border-radius: var(--radius);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.test-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.4rem;
+}
+
+.test-card .btn {
+  margin-top: auto;
+  width: 100%;
+}
+
+.test-number {
+  font-weight: 700;
+  color: var(--accent);
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.test-source {
+  font-size: 0.875rem;
+  color: var(--muted);
+  margin-bottom: 0.6rem;
+}
+
+.test-desc {
+  font-size: 0.95rem;
+}
+
+.test-meta {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.875rem;
+  color: var(--muted);
+  margin-bottom: 1rem;
+  list-style: none;
+  padding: 0;
+  gap: 0.3rem;
+}
+
+.test-card.is-locked {
+  background: var(--surface-alt);
+  box-shadow: none;
+  border-style: dashed;
+  color: var(--muted);
+}
+.test-card.is-locked .test-number,
+.test-card.is-locked h3 {
+  color: var(--muted);
+}
+
+.teacher-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at 95% 10%, rgba(149, 204, 221, 0.4), transparent 45%), var(--grad);
+  border: 0;
+  color: #fff;
+  border-radius: var(--radius);
+}
+.teacher-banner p {
+  margin: 0;
+  color: var(--mint);
+}
+.teacher-banner h2 {
+  font-size: 1.3rem;
+}
+
+@media (min-width: 720px) {
+  .teacher-banner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.75rem 2rem;
+    gap: 1.5rem;
+  }
+}
+
+/* Locked cards are smaller on phones. */
+@media (max-width: 639px) {
+  .test-card.is-locked {
+    padding: 0.85rem 1.1rem;
+  }
+  .test-card.is-locked .btn,
+  .test-card.is-locked .test-desc {
+    display: none;
+  }
+  .test-card.is-locked h3 {
+    margin: 0;
+    font-size: 1rem;
+  }
+}
+
+/* Hero */
+.hero {
+  padding: 3rem 0 3.5rem;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 40px;
+  background: var(--bg);
+  clip-path: ellipse(60% 100% at 50% 100%);
+}
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+}
+.hero h1 {
+  color: #fff;
+  max-width: 36rem;
+}
+.hero-kicker {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--mint);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(149, 204, 221, 0.45);
+  border-radius: 999px;
+  padding: 0.3rem 0.85rem;
+  margin-bottom: 1.1rem;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.hero-facts {
+  list-style: none;
+  padding: 0;
+  margin: 1.75rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  color: var(--mint);
+  font-size: 0.95rem;
+}
+.hero-facts li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.hero-art {
+  display: none;
+  width: 100%;
+  max-width: 360px;
+  justify-self: center;
+}
+@media (min-width: 860px) {
+  .hero {
+    padding: 4.5rem 0 5.5rem;
+  }
+  .hero-inner {
+    grid-template-columns: 1.3fr 1fr;
+    gap: 3rem;
+  }
+  .hero-art {
+    display: block;
+  }
+}
+@media (max-width: 479px) {
+  .hero-actions .btn {
+    width: 100%;
+  }
+}
+
+/* Feature cards */
+.feature-grid {
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+@media (min-width: 760px) {
+  .feature-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+}
+.feature-card {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.4rem 1.25rem;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.feature-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--blue), var(--sky));
+}
+.feature-card h3 {
+  color: var(--indigo);
+  margin-bottom: 0.35rem;
+}
+.feature-card p:last-child {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.975rem;
+}
+.feature-step {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--blue-text);
+  margin: 0.9rem 0 0.15rem;
+}
+.feature-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 12px;
+  background: var(--mint);
+  color: var(--indigo);
+}
+.feature-icon.small {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.objectives-panel {
+  background: linear-gradient(135deg, var(--mint), #e8f3f3 60%, #f3f8fd);
+  border: 1px solid #bfdcdf;
+  border-radius: var(--radius);
+  padding: 1.4rem 1.4rem 1.1rem;
+}
+.objectives-panel-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+.objectives-panel-head h3 {
+  margin: 0;
+  color: var(--indigo);
+}
+@media (min-width: 760px) {
+  .objectives-panel {
+    padding: 1.75rem 2rem 1.25rem;
+  }
+  .objectives-columns {
+    columns: 2;
+    column-gap: 2.5rem;
+  }
+  .objectives-columns li {
+    break-inside: avoid;
+  }
+}
+
+/* Tests section */
+.tests-section {
+  margin-top: 2rem;
+  padding: 3rem 0 2.5rem;
+  background: linear-gradient(180deg, #e9f3f4, var(--bg));
+  border-top: 1px solid var(--border);
+}
+.test-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lift);
+}
+.test-card-band {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.1rem;
+  color: #fff;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(149, 204, 221, 0.22), transparent 50%),
+    linear-gradient(135deg, #293681 0%, #3049a6 60%, #3a62c4 100%);
+}
+.test-card-band .test-number {
+  color: #fff;
+  font-size: 1rem;
+}
+.test-card-band .test-source {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  color: #e6f1f1;
+}
+.test-card-band .status-tag {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+}
+.test-badge {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--indigo);
+  font-weight: 800;
+  font-size: 1.15rem;
+  box-shadow: 0 2px 8px rgba(12, 20, 60, 0.2);
+}
+.test-badge.large {
+  width: 3.25rem;
+  height: 3.25rem;
+  font-size: 1.4rem;
+  background: var(--grad);
+  color: #fff;
+  margin-bottom: 0.9rem;
+}
+.test-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.1rem 1.15rem 1.25rem;
+}
+.test-card-body h3 {
+  color: var(--indigo);
+  font-size: 1.1rem;
+}
+.test-meta li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.test-meta svg {
+  color: var(--blue-text);
+}
+
+.locked-heading {
+  margin: 2.25rem 0 0.85rem;
+  font-size: 1rem;
+  color: var(--muted);
+}
+.locked-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+@media (min-width: 1024px) {
+  .locked-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+.locked-card {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.85rem 1rem;
+  border: 1.5px dashed var(--border-strong);
+  border-radius: var(--radius-small);
+  background: rgba(255, 255, 255, 0.55);
+  color: var(--muted);
+}
+.locked-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  background: var(--surface-alt);
+  color: var(--muted);
+}
+.locked-title {
+  margin: 0;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+.locked-text {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+/* Teacher banner */
+.teacher-banner h2 {
+  color: #fff;
+}
+.teacher-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
+.teacher-copy {
+  flex: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .test-card:hover {
+    transform: none;
+  }
+}
+@media (max-width: 759px) {
+  .feature-card {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 1rem;
+    padding: 1.2rem 1.1rem 1.1rem;
+  }
+  .feature-card .feature-icon {
+    grid-row: 1 / span 3;
+  }
+  .feature-step {
+    margin-top: 0;
+  }
+}
+
+/* Premium lessons */
+.premium-panel {
+  margin-top: 2.5rem;
+  border-radius: var(--radius);
+  padding: 1.4rem 1.25rem 1.25rem;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(149, 204, 221, 0.45), transparent 50%),
+    linear-gradient(135deg, #ffffff, var(--mint));
+  border: 1px solid var(--sky);
+}
+@media (min-width: 640px) {
+  .premium-panel {
+    padding: 1.75rem 2rem 1.75rem;
+  }
+}
+.premium-head {
+  max-width: 40rem;
+  margin-bottom: 1.25rem;
+}
+.premium-head h3 {
+  color: var(--indigo);
+  font-size: 1.25rem;
+  margin: 0.6rem 0 0.35rem;
+}
+.premium-head p {
+  color: var(--muted);
+  margin: 0;
+}
+.premium-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--grad);
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(41, 54, 129, 0.25);
+}
+.premium-panel .locked-card {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1.5px dashed var(--sky);
+}
+.premium-panel .locked-icon {
+  background: var(--indigo);
+  color: #fff;
+}
+.premium-panel .locked-text {
+  color: #3552b4;
+  font-weight: 600;
+}

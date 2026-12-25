@@ -1,0 +1,630 @@
+{
+ "test-1": {
+  "1": [
+   {
+    "speaker": "Official",
+    "text": "Hello, Tourist Information Centre, Mike speaking, how can I help you?"
+   },
+   {
+    "speaker": "Woman",
+    "text": "Oh, hi. I wanted to find out about cookery classes. I believe there are some one-day classes for tourists?"
+   },
+   {
+    "speaker": "Official",
+    "text": "Well, they’re open to everyone, but tourists are always welcome. OK, let me give you some details of what’s available. There are several classes. One very popular one is at the Food Studio."
+   },
+   {
+    "speaker": "Woman",
+    "text": "OK"
+   },
+   {
+    "speaker": "Official",
+    "text": "They focus on seasonal products, and as well as teaching you how to cook them, they also show you how to choose them."
+   },
+   {
+    "speaker": "Woman",
+    "text": "Right, that sounds good. How big are the classes?"
+   },
+   {
+    "speaker": "Official",
+    "text": "I’m not sure exactly, but they’ll be quite small."
+   },
+   {
+    "speaker": "Woman",
+    "text": "And could I get a private lesson there?"
+   },
+   {
+    "speaker": "Official",
+    "text": "I think so … let me check, yes, they do offer those. Though in fact most of the people who attend the classes find it’s a nice way of getting to know one another."
+   },
+   {
+    "speaker": "Woman",
+    "text": "I suppose it must be, yes."
+   },
+   {
+    "speaker": "Official",
+    "text": "And this company has a special deal for clients where they offer a discount of 20 percent if you return for a further class."
+   },
+   {
+    "speaker": "Woman",
+    "text": "OK. But you said there were several classes?"
+   },
+   {
+    "speaker": "Official",
+    "text": "That’s right. Another one you might be interested in is Bond’s Cookery School. They’re quite new, they just opened six months ago, but I’ve heard good things about them. They concentrate on teaching you to prepare healthy food, and they have quite a lot of specialist staff."
+   },
+   {
+    "speaker": "Woman",
+    "text": "So is that food for people on a diet and things like that? I don’t know if I’d be interested in that."
+   },
+   {
+    "speaker": "Official",
+    "text": "Well, I don’t think they particularly focus on low calorie diets or weight loss. It’s more to do with recipes that look at specific needs, like including ingredients that will help build up your bones and make them stronger, that sort of thing."
+   },
+   {
+    "speaker": "Woman",
+    "text": "I see. Well, I might be interested, I’m not sure. Do they have a website I could check?"
+   },
+   {
+    "speaker": "Official",
+    "text": "Yes, just key in the name of the school – it’ll come up. And if you want to know more about them, every Thursday evening they have a lecture at the school. It’s free and you don’t need to book or anything, just turn up at 7.30. And that might give you an idea of whether you want to go to an actual class."
+   },
+   {
+    "break": true
+   },
+   {
+    "speaker": "Official",
+    "text": "OK, there’s one more place you might be interested in. That’s got a rather strange name, it’s called The Arretsa Centre – that’s spelled A-R-R-E-T-S-A."
+   },
+   {
+    "speaker": "Woman",
+    "text": "OK."
+   },
+   {
+    "speaker": "Official",
+    "text": "They’ve got a very good reputation. They do a bit of meat and fish cookery but they mostly specialise in vegetarian dishes."
+   },
+   {
+    "speaker": "Woman",
+    "text": "Right. That’s certainly an area I’d like to learn more about. I’ve got lots of friends who don’t eat meat. In fact, I think I might have seen that school today. Is it just by the market?"
+   },
+   {
+    "speaker": "Official",
+    "text": "That’s right. So they don’t have any problem getting their ingredients. They’re right next door. And they also offer a special two-hour course in how to use a knife. They cover all the different skills – buying them, sharpening, chopping techniques. It gets booked up quickly though so you’d need to check it was available."
+   },
+   {
+    "speaker": "Woman",
+    "text": "Right, well thank you very much. I’ll go and …"
+   }
+  ],
+  "2": [
+   {
+    "text": "Good evening everyone. My name’s Phil Sutton, and I’m chairman of the Highways Committee. We’ve called this meeting to inform members of the public about the new regulations for traffic and parking we’re proposing for Granford. I’ll start by summarising these changes before we open the meeting to questions."
+   },
+   {
+    "text": "So, why do we need to make these changes to traffic systems in Granford? Well, we’re very aware that traffic is becoming an increasing problem. It’s been especially noticeable with the increase in heavy traffic while they’ve been building the new hospital. But it’s the overall rise in the volume of traffic of all kinds that’s concerning us. To date there’s not been any increase in traffic accidents, but that’s not something we want to see happen, obviously."
+   },
+   {
+    "text": "We recently carried out a survey of local residents, and their responses were interesting. People were very concerned about the lack of visibility on some roads due to cars parked along the sides of the roads. We’d expected complaints about the congestion near the school when parents are dropping off their children or picking them up, but this wasn’t top of the list, and nor were noise and fumes from trucks and lorries, though they were mentioned by some people."
+   },
+   {
+    "text": "We think these new traffic regulations would make a lot of difference. But we still have a long way to go. We’ve managed to keep our proposals within budget, just, so they can be covered by the Council. But, of course, it’s no good introducing new regulations if we don’t have a way of making sure that everyone obeys them, and that’s an area we’re still working on with the help of representatives from the police force."
+   },
+   {
+    "break": true
+   },
+   {
+    "text": "OK, so this slide shows a map of the central area of Granford, with the High Street in the middle and School Road on the right. Now, we already have a set of traffic lights in the High Street at the junction with Station Road, but we’re planning to have another set at the other end, at the School Road junction, to regulate the flow of traffic along the High Street."
+   },
+   {
+    "text": "We’ve decided we definitely need a pedestrian crossing. We considered putting this on School Road, just outside the school, but in the end we decided that could lead to a lot of traffic congestion so we decided to locate it on the High Street, crossing the road in front of the supermarket. That’s a very busy area, so it should help things there."
+   },
+   {
+    "text": "We’re proposing some changes to parking. At present, parking isn’t allowed on the High Street outside the library, but we’re going to change that, and allow parking there, but not at the other end of the High Street near School Road."
+   },
+   {
+    "text": "There’ll be a new ‘No Parking’ sign on School Road, just by the entrance to the school, forbidding parking for 25 metres. This should improve visibility for drivers and pedestrians, especially on the bend just to the north of the school."
+   },
+   {
+    "text": "As far as disabled drivers are concerned, at present they have parking outside the supermarket, but lorries also use those spaces, so we’ve got two new disabled parking spaces on the side road up towards the bank. It’s not ideal, but probably better than the present arrangement."
+   },
+   {
+    "text": "We also plan to widen the pavement on School Road. We think we can manage to get an extra half-metre on the bend just before you get to the school, on the same side of the road."
+   },
+   {
+    "text": "Finally, we’ve introduced new restrictions on loading and unloading for the supermarket, so lorries will only be allowed to stop there before 8 am. That’s the supermarket on School Road – we kept to the existing arrangements with the High Street supermarket."
+   },
+   {
+    "text": "OK. So that’s about it. Now, would anyone …"
+   }
+  ]
+ },
+ "test-2": {
+  "1": [
+   {
+    "speaker": "Carl",
+    "text": "Hi, come and take a seat."
+   },
+   {
+    "speaker": "Julie",
+    "text": "Thank you."
+   },
+   {
+    "speaker": "Carl",
+    "text": "My name’s Carl Rogers and I’m one of the doctors here at the Total Health Clinic. So I understand this is your first visit to the clinic?"
+   },
+   {
+    "speaker": "Julie",
+    "text": "Yes, it is."
+   },
+   {
+    "speaker": "Carl",
+    "text": "OK, well I hope you’ll be very happy with the service you receive here. So if it’s alright with you I’ll take a few details to help me give you the best possible service."
+   },
+   {
+    "speaker": "Julie",
+    "text": "Sure."
+   },
+   {
+    "speaker": "Carl",
+    "text": "So can I check first of all that we have the correct personal details for you? So your full name is Julie Anne Garcia?"
+   },
+   {
+    "speaker": "Julie",
+    "text": "That’s correct."
+   },
+   {
+    "speaker": "Carl",
+    "text": "Perfect. And can I have a contact phone number?"
+   },
+   {
+    "speaker": "Julie",
+    "text": "It’s 219 442 9785."
+   },
+   {
+    "speaker": "Carl",
+    "text": "OK, and then can I just check that we have the correct date of birth?"
+   },
+   {
+    "speaker": "Julie",
+    "text": "October tenth, 1992."
+   },
+   {
+    "speaker": "Carl",
+    "text": "Oh, I actually have 1991, I’ll just correct that now. Right, so that’s all good. Now I just need just a few more personal details … do you have an occupation, either full-time or part-time?"
+   },
+   {
+    "speaker": "Julie",
+    "text": "Yes, I work full-time in Esterhazy’s – you know, the restaurant chain. I started off as a waitress there a few years ago and I’m a manager now."
+   },
+   {
+    "speaker": "Carl",
+    "text": "Oh I know them, yeah, they’re down on 114th Street, aren’t they?"
+   },
+   {
+    "speaker": "Julie",
+    "text": "That’s right."
+   },
+   {
+    "speaker": "Carl",
+    "text": "Yeah, I’ve been there a few times. I just love their salads."
+   },
+   {
+    "speaker": "Julie",
+    "text": "That’s good to hear."
+   },
+   {
+    "speaker": "Carl",
+    "text": "Right, so one more thing I need to know before we talk about why you’re here, Julie, and that’s the name of your insurance company."
+   },
+   {
+    "speaker": "Julie",
+    "text": "It’s Cawley Life Insurance, that’s C-A-W-L-E-Y."
+   },
+   {
+    "speaker": "Carl",
+    "text": "Excellent, thank you so much."
+   },
+   {
+    "break": true
+   },
+   {
+    "speaker": "Carl",
+    "text": "Now Julie, let’s look at how we can help you. So tell me a little about what brought you here today."
+   },
+   {
+    "speaker": "Julie",
+    "text": "Well, I’ve been getting a pain in my knee, the left one. Not very serious at first, but it’s gotten worse, so I thought I ought to see someone about it."
+   },
+   {
+    "speaker": "Carl",
+    "text": "That’s certainly the right decision. So how long have you been aware of this pain? Is it just a few days, or is it longer than that?"
+   },
+   {
+    "speaker": "Julie",
+    "text": "Longer. It’s been worse for the last couple of days, but it’s three weeks since I first noticed it. It came on quite gradually though, so I kind of ignored it at first."
+   },
+   {
+    "speaker": "Carl",
+    "text": "And have you taken any medication yourself, or treated it in any way?"
+   },
+   {
+    "speaker": "Julie",
+    "text": "Yeah, I’ve been taking medication to deal with the pain. Tylenol, and that works OK for a few hours. But I don’t like to keep taking it."
+   },
+   {
+    "speaker": "Carl",
+    "text": "OK. And what about heat treatment? Have you tried applying heat at all?"
+   },
+   {
+    "speaker": "Julie",
+    "text": "No, but I have been using ice on it for the last few days."
+   },
+   {
+    "speaker": "Carl",
+    "text": "And does that seem to help the pain at all?"
+   },
+   {
+    "speaker": "Julie",
+    "text": "A little, yes."
+   },
+   {
+    "speaker": "Carl",
+    "text": "Good. Now you look as if you’re quite fit normally?"
+   },
+   {
+    "speaker": "Julie",
+    "text": "I am, yes."
+   },
+   {
+    "speaker": "Carl",
+    "text": "So do you do any sport on a regular basis?"
+   },
+   {
+    "speaker": "Julie",
+    "text": "Yes, I play a lot of tennis. I belong to a club so I go there a lot. I’m quite competitive so I enjoy that side of it as well as the exercise. But I haven’t gone since this started."
+   },
+   {
+    "speaker": "Carl",
+    "text": "Sure. And do you do any other types of exercise?"
+   },
+   {
+    "speaker": "Julie",
+    "text": "Yeah, I sometimes do a little swimming, but usually just when I’m on vacation. But normally I go running a few times a week, maybe three or four times."
+   },
+   {
+    "speaker": "Carl",
+    "text": "Hmm. So your legs are getting quite a pounding. But you haven’t had any problems up to now?"
+   },
+   {
+    "speaker": "Julie",
+    "text": "No, not with my legs. I did have an accident last year when I slipped and hurt my shoulder, but that’s better now."
+   },
+   {
+    "speaker": "Carl",
+    "text": "Excellent. And do you have any allergies?"
+   },
+   {
+    "speaker": "Julie",
+    "text": "No, none that I’m aware of."
+   },
+   {
+    "speaker": "Carl",
+    "text": "And do you take any medication on a regular basis?"
+   },
+   {
+    "speaker": "Julie",
+    "text": "Well, I take vitamins but that’s all. I’m generally very healthy."
+   },
+   {
+    "speaker": "Carl",
+    "text": "OK, well let’s have a closer look and see what might be causing this problem. If you can just get up …"
+   }
+  ],
+  "2": [
+   {
+    "text": "We’ll be arriving at Branley Castle in about five minutes, but before we get there I’ll give you a little information about the castle and what our visit will include."
+   },
+   {
+    "text": "So in fact there’s been a castle on this site for over eleven hundred years. The first building was a fort constructed in 914 AD for defence against Danish invaders by King Alfred the Great’s daughter, who ruled England at the time. In the following century, after the Normans conquered England, the land was given to a nobleman called Richard de Vere, and he built a castle there that stayed in the de Vere family for over four hundred years."
+   },
+   {
+    "text": "However, when Queen Elizabeth I announced that she was going to visit the castle in 1576 it was beginning to look a bit run down, and it was decided that rather than repair the guest rooms, they’d make a new house for her out of wood next to the main hall. She stayed there for four nights and apparently it was very luxurious, but unfortunately it was destroyed a few years later by fire."
+   },
+   {
+    "text": "In the seventeenth century the castle belonged to the wealthy Fenys family, who enlarged it and made it more comfortable. However, by 1982 the Fenys family could no longer afford to maintain the castle, even though they received government support, and they put it on the market. It was eventually taken over by a company who owned a number of amusement parks, but when we get there I think you’ll see that they’ve managed to retain the original atmosphere of the castle."
+   },
+   {
+    "text": "When you go inside, you’ll find that in the state rooms there are life-like moving wax models dressed in costumes of different periods in the past, which even carry on conversations together. As well as that, in every room there are booklets giving information about what the room was used for and the history of the objects and furniture it contains."
+   },
+   {
+    "text": "The castle park’s quite extensive. At one time sheep were kept there, and in the nineteenth century the owners had a little zoo with animals like rabbits and even a baby elephant. Nowadays the old zoo buildings are used for public displays of painting and sculpture. The park also has some beautiful trees, though the oldest of all, which dated back 800 years, was sadly blown down in 1987."
+   },
+   {
+    "text": "Now, you’re free to wander around on your own until 4.30, but then at the end of our visit we’ll all meet together at the bottom of the Great Staircase. We’ll then go on to the long gallery, where there’s a wonderful collection of photographs showing the family who owned the castle a hundred years ago having tea and cakes in the conservatory – and we’ll then take you to the same place, where afternoon tea will be served to you."
+   },
+   {
+    "break": true
+   },
+   {
+    "text": "Now if you can take a look at your plans you’ll see Branley Castle has four towers, joined together by a high wall, with the river on two sides."
+   },
+   {
+    "text": "Don’t miss seeing the Great Hall. That’s near the river in the main tower, the biggest one, which was extended and redesigned in the eighteenth century."
+   },
+   {
+    "text": "If you want to get a good view of the whole castle, you can walk around the walls. The starting point’s quite near the main entrance – walk straight down the path until you get to the south gate, and it’s just there. Don’t go on to the north gate – there’s no way up from there."
+   },
+   {
+    "text": "There’ll shortly be a show in which you can see archers displaying their skill with a bow and arrow. The quickest way to get there is to take the first left after the main entrance and follow the path past the bridge, then you’ll see it in front of you at the end."
+   },
+   {
+    "text": "If you like animals there’s also a display of hunting birds – falcons and eagles and so on. If you go from the main entrance in the direction of the south gate, but turn right before you get there instead of going through it, you’ll see it on your right past the first tower."
+   },
+   {
+    "text": "At 3 pm there’s a short performance of traditional dancing on the outdoor stage. That’s right at the other side of the castle from the entrance, and over the bridge. It’s about ten minutes’ walk or so."
+   },
+   {
+    "text": "And finally the shop. It’s actually inside one of the towers, but the way in is from the outside. Just take the first left after the main entrance, go down the path and take the first right. It’s got some lovely gifts and souvenirs."
+   },
+   {
+    "text": "Right, so we’re just arriving …"
+   }
+  ]
+ },
+ "test-3": {
+  "3": [
+   {
+    "speaker": "Cathy",
+    "text": "OK, Graham, so let’s check we both know what we’re supposed to be doing."
+   },
+   {
+    "speaker": "Graham",
+    "text": "OK."
+   },
+   {
+    "speaker": "Cathy",
+    "text": "So, for the university’s open day, we have to plan a display on British life and literature in the mid-19th century."
+   },
+   {
+    "speaker": "Graham",
+    "text": "That’s right. But we’ll have some people to help us find the materials and set it up, remember – for the moment, we just need to plan it."
+   },
+   {
+    "speaker": "Cathy",
+    "text": "Good. So have you gathered who’s expected to come and see the display? Is it for the people studying English, or students from other departments? I’m not clear about it."
+   },
+   {
+    "speaker": "Graham",
+    "text": "Nor me. That was how it used to be, but it didn’t attract many people, so this year it’s going to be part of an open day, to raise the university’s profile. It’ll be publicised in the city, to encourage people to come and find out something of what goes on here. And it’s included in the information that’s sent to people who are considering applying to study here next year."
+   },
+   {
+    "speaker": "Cathy",
+    "text": "Presumably some current students and lecturers will come?"
+   },
+   {
+    "speaker": "Graham",
+    "text": "I would imagine so, but we’ve been told to concentrate on the other categories of people."
+   },
+   {
+    "speaker": "Cathy",
+    "text": "Right. We don’t have to cover the whole range of 19th-century literature, do we?"
+   },
+   {
+    "speaker": "Graham",
+    "text": "No, it’s entirely up to us. I suggest just using Charles Dickens."
+   },
+   {
+    "speaker": "Cathy",
+    "text": "That’s a good idea. Most people have heard of him, and have probably read some of his novels, or seen films based on them, so that’s a good lead-in to life in his time."
+   },
+   {
+    "speaker": "Graham",
+    "text": "Exactly. And his novels show the awful conditions that most people had to live in, don’t they: he wanted to shock people into doing something about it."
+   },
+   {
+    "speaker": "Cathy",
+    "text": "Did he do any campaigning, other than writing?"
+   },
+   {
+    "speaker": "Graham",
+    "text": "Yes, he campaigned for education and other social reforms, and gave talks, but I’m inclined to ignore that and focus on the novels."
+   },
+   {
+    "speaker": "Cathy",
+    "text": "Yes, I agree."
+   },
+   {
+    "break": true
+   },
+   {
+    "speaker": "Cathy",
+    "text": "OK, so now shall we think about a topic linked to each novel?"
+   },
+   {
+    "speaker": "Graham",
+    "text": "Yes. I’ve printed out a list of Dickens’ novels in the order they were published, in the hope you’d agree to focus on him!"
+   },
+   {
+    "speaker": "Cathy",
+    "text": "You’re lucky I did agree! Let’s have a look. OK, the first was The Pickwick Papers, published in 1836. It was very successful when it came out, wasn’t it, and was adapted for the theatre straight away."
+   },
+   {
+    "speaker": "Graham",
+    "text": "There’s an interesting point, though, that there’s a character who keeps falling asleep, and that medical condition was named after the book – Pickwickian Syndrome."
+   },
+   {
+    "speaker": "Cathy",
+    "text": "Oh, so why don’t we use that as the topic, and include some quotations from the novel?"
+   },
+   {
+    "speaker": "Graham",
+    "text": "Right. Next is Oliver Twist. There’s a lot in the novel about poverty. But maybe something less obvious …"
+   },
+   {
+    "speaker": "Cathy",
+    "text": "Well Oliver is taught how to steal, isn’t he? We could use that to illustrate the fact that very few children went to school, particularly not poor children, so they learnt in other ways."
+   },
+   {
+    "speaker": "Graham",
+    "text": "Good idea. What’s next?"
+   },
+   {
+    "speaker": "Cathy",
+    "text": "Maybe Nicholas Nickleby. Actually he taught in a really cruel school, didn’t he?"
+   },
+   {
+    "speaker": "Graham",
+    "text": "That’s right. But there’s also the company of touring actors that Nicholas joins. We could do something on theatres and other amusements of the time. We don’t want only the bad things, do we?"
+   },
+   {
+    "speaker": "Cathy",
+    "text": "OK."
+   },
+   {
+    "speaker": "Graham",
+    "text": "What about Martin Chuzzlewit? He goes to the USA, doesn’t he?"
+   },
+   {
+    "speaker": "Cathy",
+    "text": "Yes, and Dickens himself had been there a year before, and drew on his experience there in the novel."
+   },
+   {
+    "speaker": "Graham",
+    "text": "I wonder, though … The main theme is selfishness, so we could do something on social justice? No, too general, let’s keep to your idea – I think it would work well."
+   },
+   {
+    "speaker": "Cathy",
+    "text": "He wrote Bleak House next – that’s my favourite of his novels."
+   },
+   {
+    "speaker": "Graham",
+    "text": "Yes, mine too. His satire of the legal system is pretty powerful."
+   },
+   {
+    "speaker": "Cathy",
+    "text": "That’s true, but think about Esther, the heroine. As a child she lives with someone she doesn’t know is her aunt, who treats her very badly. Then she’s very happy living with her guardian, and he puts her in charge of the household. And at the end she gets married and her guardian gives her and her husband a house, where of course they’re very happy."
+   },
+   {
+    "speaker": "Graham",
+    "text": "Yes, I like that."
+   },
+   {
+    "speaker": "Cathy",
+    "text": "What shall we take next? Little Dorrit? Old Mr Dorrit has been in a debtors’ prison for years …"
+   },
+   {
+    "speaker": "Graham",
+    "text": "So was Dickens’ father, wasn’t he?"
+   },
+   {
+    "speaker": "Cathy",
+    "text": "That’s right."
+   },
+   {
+    "speaker": "Graham",
+    "text": "What about focusing on the part when Mr Dorrit inherits a fortune, and he starts pretending he’s always been rich?"
+   },
+   {
+    "speaker": "Cathy",
+    "text": "Good idea."
+   },
+   {
+    "speaker": "Graham",
+    "text": "OK, so next we need to think about what materials we want to illustrate each issue. That’s going to be quite hard."
+   }
+  ],
+  "4": [
+   {
+    "text": "I’m going to report on a case study of a programme which has been set up to help rural populations in Mozambique, a largely agricultural country in South-East Africa."
+   },
+   {
+    "text": "The programme worked with three communities in Chicualacuala district, near the Limpopo River. This is a dry and arid region, with unpredictable rainfall. Because of this, people in the area were unable to support themselves through agriculture and instead they used the forest as a means of providing themselves with an income, mainly by selling charcoal. However, this was not a sustainable way of living in the long term, as they were rapidly using up this resource."
+   },
+   {
+    "text": "To support agriculture in this dry region, the programme focused primarily on making use of existing water resources from the Limpopo River by setting up systems of irrigation, which would provide a dependable water supply for crops and animals. The programme worked closely with the district government in order to find the best way of implementing this. The region already had one farmers’ association, and it was decided to set up two more of these. These associations planned and carried out activities including water management, livestock breeding and agriculture, and it was notable that in general, women formed the majority of the workforce."
+   },
+   {
+    "text": "It was decided that in order to keep the crops safe from animals, both wild and domestic, special areas should be fenced off where the crops could be grown. The community was responsible for creating these fences, but the programme provided the necessary wire for making them."
+   },
+   {
+    "text": "Once the area had been fenced off, it could be cultivated. The land was dug, so that vegetables and cereals appropriate to the climate could be grown, and the programme provided the necessary seeds for this. The programme also provided pumps so that water could be brought from the river in pipes to the fields. However, the labour was all provided by local people, and they also provided and put up the posts that supported the fences around the fields."
+   },
+   {
+    "break": true
+   },
+   {
+    "text": "Once the programme had been set up, its development was monitored carefully. The farmers were able to grow enough produce not just for their own needs, but also to sell. However, getting the produce to places where it could be marketed was sometimes a problem, as the farmers did not have access to transport, and this resulted in large amounts of produce, especially vegetables, being spoiled. This problem was discussed with the farmers’ associations and it was decided that in order to prevent food from being spoiled, the farmers needed to learn techniques for its preservation."
+   },
+   {
+    "text": "There was also an additional initiative that had not been originally planned, but which became a central feature of the programme. This was when farmers started to dig holes for tanks in the fenced-off areas and to fill these with water and use them for breeding fish – an important source of protein. After a time, another suggestion was made by local people which hadn’t been part of the programme’s original proposal, but which was also adopted later on. They decided to try setting up colonies of bees, which would provide honey both for their own consumption and to sell."
+   },
+   {
+    "text": "So what lessons can be learned from this programme? First of all, it tells us that in dry, arid regions, if there is access to a reliable source of water, there is great potential for the development of agriculture. In Chicualacuala, there was a marked improvement in agricultural production, which improved food security and benefited local people by providing them with both food and income. However, it’s important to set realistic timelines for each phase of the programme, especially for its design, as mistakes made at this stage may be hard to correct later on."
+   },
+   {
+    "text": "The programme demonstrates that sustainable development is possible in areas where …"
+   }
+  ]
+ },
+ "test-4": {
+  "2": [
+   {
+    "text": "Hello everyone. It’s good to see that so many members of the public have shown up for our presentation on the new housing development planned on the outskirts of Nunston. I’m Mark Reynolds and I’m Communications Manager at the development."
+   },
+   {
+    "text": "I’ll start by giving you a brief overview of our plans for the development. So one thing I’m sure you’ll want to know is why we’ve selected this particular site for a housing development. At present it’s being used for farming, like much of the land around Nunston. But because of the new industrial centre in Nunston, there’s a lot of demand for housing for employees in the region, as many employees are having to commute long distances at present. Of course, there’s also the fact that we have an international airport just 20 minutes’ drive away, but although that’s certainly convenient, it wasn’t one of our major criteria for choosing the site. We were more interested in the fact that there’s an excellent hospital just 15 kilometres away, and a large secondary school even closer than that. One drawback to the site is that it’s on quite a steep slope, but we’ve taken account of that in our planning so it shouldn’t be a major problem."
+   },
+   {
+    "text": "We’ve had a lot of positive feedback about the plans. People like the wide variety of accommodation types and prices, and the fact that it’s only a short drive to get out into the countryside from the development. We were particularly pleased that so many people liked the designs for the layout of the development, with the majority of people saying it generally made a good impression and blended in well with the natural features of the landscape, with provision made for protecting trees and wildlife on the site. Some people have mentioned that they’d like to see more facilities for cyclists, and we’ll look at that, but the overall feedback has been that the design and facilities of the development make it seem a place where people of all ages can live together happily."
+   },
+   {
+    "break": true
+   },
+   {
+    "text": "Ok, so I’ll put a map of the proposed development up on the screen. You’ll see it’s bounded on the south side by the main road, which then goes on to Nunston. Another boundary is formed by London Road, on the western side of the development. Inside the development there’ll be about 400 houses and 3 apartment blocks."
+   },
+   {
+    "text": "There’ll also be a school for children up to 11 years old. If you look at the South Entrance at the bottom of the map, there’s a road from there that goes right up through the development. The school will be on that road, at the corner of the second turning to the left."
+   },
+   {
+    "text": "A large sports centre is planned with facilities for indoor and outdoor activities. This will be on the western side of the development, just below the road that branches off from London Road."
+   },
+   {
+    "text": "There’ll be a clinic where residents can go if they have any health problems. Can you see the lake towards the top of the map? The clinic will be just below this, to the right of a street of houses."
+   },
+   {
+    "text": "There’ll also be a community centre for people of all ages. On the northeast side of the development, there’ll be a row of specially designed houses specifically for residents over 65, and the community centre will be adjoining this."
+   },
+   {
+    "text": "We haven’t forgotten about shopping. There’ll be a supermarket between the two entrances to the development. We’re planning to leave the three large trees near London Road, and it’ll be just to the south of these."
+   },
+   {
+    "text": "It’s planned to have a playground for younger children. If you look at the road that goes up from the South Entrance, you’ll see it curves round to the left at the top, and the playground will be in that curve, with nice views of the lake."
+   },
+   {
+    "text": "OK, so now does anyone …"
+   }
+  ],
+  "4": [
+   {
+    "text": "Good morning. Now, we’ve been asked to choose an aspect of European clothing or fashion and to talk about its development over time."
+   },
+   {
+    "text": "I decided to focus on a rather small area of clothing and that’s pockets. I chose pockets for two reasons, really. We all have them – in jeans, jackets, coats, for example – and even though we often carry bags or briefcases as well, nothing is quite as convenient as being able to pop your phone or credit card into your pocket. Yet, I suspect that, other than that, people don’t really think about pockets too much and they’re rather overlooked as a fashion item."
+   },
+   {
+    "text": "It’s certainly very interesting to go back in time and see how pockets developed for men and women. In the 18th century, fashions were quite different from the way they are now, and pockets were too. If we think about male fashion first … that was the time when suits became popular. Trousers were knee-length only and referred to as ‘breeches’, the waistcoats were short and the jackets were long, but all three garments were lined with material and pockets were sewn into this cloth by whichever tailor the customer used. The wearer could then carry small objects such as pencils or coins on their person and reach them through a gap in the lining. Coat pockets became increasingly decorative on the outside for men who wanted to look stylish, but they were often larger but plainer if the wearer was someone with a profession who needed to carry medical instruments – a doctor or physician, for example."
+   },
+   {
+    "break": true
+   },
+   {
+    "text": "The development of women’s pockets was a little different. For one thing, they weren’t nearly as visible or as easy to reach as men’s. In the 18th and 19th centuries, women carried numerous possessions on their person and some of these could be worth a lot of money. Women were more vulnerable to theft and wealthy women, in particular, worried constantly about pickpockets. So – what they did was to have a pair of pockets made that were tied together with string. The pockets were made of fabric, which might be recycled cloth if the wearer had little money or something more expensive, such as linen, sometimes featuring very delicate embroidery. Women tied the pockets around their waist so that they hung beneath their clothes. Remember, skirts were long then and there was plenty of room to hide a whole range of small possessions between the layers of petticoats that were commonly worn. They would have an opening in the folds of their skirts through which they could reach whatever they needed, like their perfume. Working women, of course, also needed to carry around items that they might use for whatever job or trade they were involved in, but their pairs of pockets still remained on the inside of their clothing, they just got bigger or longer sometimes reaching down to their knees!"
+   },
+   {
+    "text": "So the tie-on pockets went well into the 19th century and only changed when fashion altered towards the end of that period. That’s when dresses became tighter and less bulky, and the pairs of pockets became very noticeable – they stood out too much and detracted from the woman’s image. Women who had been used to carrying around a range of personal possessions – and still wanted to – needed somewhere to carry these items about their person. That was when small bags, or pouches as they were known, came into fashion and, of course, they inevitably led on to the handbag of more modern times, particularly when fashion removed pockets altogether."
+   }
+  ]
+ }
+}

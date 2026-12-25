@@ -1,0 +1,104 @@
+/* Learning summary page. */
+
+.save-panel .save-help {
+  margin: 0.9rem 0 0;
+  padding-left: 1.1rem;
+}
+.save-panel .save-help li {
+  margin-bottom: 0.3rem;
+}
+
+.summary-doc {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.1rem;
+  box-shadow: var(--shadow);
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .summary-doc {
+    padding: 2rem 2.25rem;
+  }
+}
+
+.summary-doc h1 {
+  font-size: clamp(1.4rem, 4vw, 1.8rem);
+}
+.summary-doc h2 {
+  font-size: 1.15rem;
+  margin-top: 1.75rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--border);
+  border-bottom-color: var(--sky);
+}
+.summary-doc ul {
+  padding-left: 1.2rem;
+}
+.summary-meta {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.summary-score {
+  font-size: 1.2rem;
+}
+.summary-vocab div {
+  margin-bottom: 0.65rem;
+}
+.summary-vocab dt {
+  font-weight: 700;
+}
+.summary-vocab dd {
+  margin: 0;
+}
+.summary-q {
+  font-weight: 600;
+  margin-bottom: 0.15rem;
+}
+.summary-reflection p:last-child {
+  white-space: pre-wrap;
+}
+
+@media print {
+  .summary-doc {
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+  }
+  .summary-doc section {
+    break-inside: avoid-page;
+  }
+}
+
+/* Summary */
+.save-panel {
+  border-top: 4px solid var(--blue);
+}
+.summary-header {
+  margin: -1.5rem -1.1rem 1.25rem;
+  padding: 1.5rem 1.1rem 1.25rem;
+  background: linear-gradient(135deg, var(--mint), #edf5f5 60%, #f4f8fe);
+  border-bottom: 1px solid #bfdcdf;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+@media (min-width: 640px) {
+  .summary-header {
+    margin: -2rem -2.25rem 1.5rem;
+    padding: 2rem 2.25rem 1.5rem;
+  }
+}
+.summary-doc h1,
+.summary-doc h2 {
+  color: var(--indigo);
+}
+
+@media print {
+  .summary-header {
+    margin: 0 0 1rem;
+    padding: 0 0 0.75rem;
+    background: none;
+    border-bottom: 2px solid #293681;
+  }
+}

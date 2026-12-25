@@ -1,0 +1,23 @@
+# Source material (saved web pages, original audio, answer key notes): kept locally, not in the repository
+source/
+
+# Dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Cloudflare
+.wrangler/
+
+# Timestamp tool working files
+tools/timestamps/.venv/
+tools/timestamps/*.json
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/
+
+# Local environment
+.env
+.env.*
